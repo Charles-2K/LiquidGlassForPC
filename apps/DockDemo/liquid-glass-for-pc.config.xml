@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LiquidGlassConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <PanelWidth>300</PanelWidth>
+  <PanelWidthDivisor>4</PanelWidthDivisor>
+  <PanelHeight>60</PanelHeight>
+  <PanelRadius>-1</PanelRadius>
+  <PanelBottomMargin>6</PanelBottomMargin>
+
+  <BackgroundSource>LiveDesktop</BackgroundSource>
+  <BlurBackend>ThreeBox</BlurBackend>
+
+  <OverscanX>4</OverscanX>
+  <OverscanY>4</OverscanY>
+  <OverscanStep>16</OverscanStep>
+
+  <NoiseStrength>0</NoiseStrength>
+
+  <MovingWindowMs>180</MovingWindowMs>
+  <MovingIntervalMs>16</MovingIntervalMs>
+  <StillIntervalMs>16</StillIntervalMs>
+  <CaptureMinUpdateMs>0</CaptureMinUpdateMs>
+  <CachedIntervalMs>16</CachedIntervalMs>
+  <SettleMs>140</SettleMs>
+
+  <RecordingFps>60</RecordingFps>
+  <RecordingQueueCapacity>3</RecordingQueueCapacity>
+  <RecordingDrawCursor>true</RecordingDrawCursor>
+  <FfmpegPath>ffmpeg</FfmpegPath>
+  <RecordingEncoder>h264_mf</RecordingEncoder>
+
+  <Lens>
+    <Mode>Liquid</Mode>
+    <BlurAmount>0</BlurAmount>
+    <Saturation>1</Saturation>
+    <Exposure>0</Exposure>
+    <TintAlpha>0</TintAlpha>
+    <Contrast>1</Contrast>
+    <RefractionHeight>32</RefractionHeight>
+    <RefractionAmount>64</RefractionAmount>
+    <DepthEffect>0</DepthEffect>
+  </Lens>
+
+  <Blur>
+    <Mode>Liquid</Mode>
+    <BlurAmount>4</BlurAmount>
+    <Saturation>1.5</Saturation>
+    <Exposure>0</Exposure>
+    <TintAlpha>0</TintAlpha>
+    <Contrast>1</Contrast>
+    <RefractionHeight>32</RefractionHeight>
+    <RefractionAmount>64</RefractionAmount>
+    <DepthEffect>0</DepthEffect>
+  </Blur>
+
+  <Surface>
+    <Mode>Liquid</Mode>
+    <BlurAmount>4</BlurAmount>
+    <Saturation>1.5</Saturation>
+    <Exposure>0</Exposure>
+    <TintAlpha>128</TintAlpha>
+    <Contrast>1</Contrast>
+    <RefractionHeight>32</RefractionHeight>
+    <RefractionAmount>64</RefractionAmount>
+    <DepthEffect>0</DepthEffect>
+  </Surface>
+
+  <Acrylic>
+    <Mode>Acrylic</Mode>
+    <BlurAmount>30</BlurAmount>
+    <Saturation>1.35</Saturation>
+    <Exposure>0.08</Exposure>
+    <TintAlpha>82</TintAlpha>
+    <Contrast>1</Contrast>
+    <RefractionHeight>32</RefractionHeight>
+    <RefractionAmount>64</RefractionAmount>
+    <DepthEffect>0</DepthEffect>
+  </Acrylic>
+</LiquidGlassConfig>

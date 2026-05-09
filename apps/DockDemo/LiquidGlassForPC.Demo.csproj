@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.26100.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.20348.0</TargetPlatformMinVersion>
+    <RootNamespace>LiquidGlassForPC.DockDemo</RootNamespace>
+    <AssemblyName>LiquidGlassForPCDemo</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>x64</Platforms>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <UseWindowsForms>true</UseWindowsForms>
+    <WebView2UseWinRT>false</WebView2UseWinRT>
+    <WebView2EnableCsWinRTProjection>false</WebView2EnableCsWinRTProjection>
+    <EnableMsixTooling Condition="'$(WindowsPackageType)' != 'None'">true</EnableMsixTooling>
+    <EnableMsixTooling Condition="'$(WindowsPackageType)' == 'None'">false</EnableMsixTooling>
+    <EnableCoreMrtTooling Condition="'$(WindowsPackageType)' == 'None'">false</EnableCoreMrtTooling>
+    <ExpandPriResources Condition="'$(WindowsPackageType)' == 'None'">false</ExpandPriResources>
+    <AppxGeneratePriEnabled Condition="'$(WindowsPackageType)' == 'None'">false</AppxGeneratePriEnabled>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\LiquidGlassForPC\LiquidGlassForPC.csproj" />
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3912.50" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(WindowsPackageType)' != 'None'">
+    <AppxManifest Include="Package.appxmanifest" />
+    <Content Include="Assets\*.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\THIRD_PARTY_NOTICES.md" Link="THIRD_PARTY_NOTICES.md" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\DcompHostPresenter.dll" Link="DcompHostPresenter.dll" Condition="Exists('..\..\DcompHostPresenter.dll')" CopyToOutputDirectory="PreserveNewest" />
+    <NativeLibrary Include="..\..\DcompHostPresenter.dll" Link="DcompHostPresenter.dll" Condition="Exists('..\..\DcompHostPresenter.dll')" CopyToOutputDirectory="PreserveNewest" />
+    <EmbeddedResource Include="Assets\DockRecord.png" LogicalName="LiquidGlassForPC.DockDemo.Assets.DockRecord.png" />
+    <EmbeddedResource Include="Assets\DockSettings.png" LogicalName="LiquidGlassForPC.DockDemo.Assets.DockSettings.png" />
+    <EmbeddedResource Include="liquid-glass-for-pc.config.xml" LogicalName="LiquidGlassForPC.DockDemo.liquid-glass-for-pc.config.xml" />
+    <None Update="Assets\DockRecord.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Assets\DockSettings.png" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="liquid-glass-for-pc.config.xml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

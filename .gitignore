@@ -1,0 +1,14 @@
+bin/
+obj/
+dist/
+release/
+AppPackages/
+*.zip
+*.cer
+*.pfx
+*.dll
+*.exp
+*.lib
+*.user
+*.suo
+.vs/
