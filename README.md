@@ -7,7 +7,7 @@ It uses Win32, DirectComposition, and Windows Graphics Capture for desktop sampl
 Host apps own their UI, interactions, and overlays; the library only provides the glass panel capability.
 
 <p align="center">
-  <img src="assets/dock-demo.gif" alt="DockDemo preview" width="720">
+  <img src="assets/dock-demo.webp" alt="DockDemo preview" width="680">
 </p>
 
 ## DockDemo

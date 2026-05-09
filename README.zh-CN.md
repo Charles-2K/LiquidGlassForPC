@@ -7,7 +7,7 @@ LiquidGlassForPC 是一个 Windows 桌面液态玻璃 / Acrylic 面板库，并�
 宿主应用负责自己的 UI、交互和 overlay，库只提供玻璃面板能力。
 
 <p align="center">
-  <img src="assets/dock-demo.gif" alt="DockDemo 预览" width="720">
+  <img src="assets/dock-demo.webp" alt="DockDemo 预览" width="680">
 </p>
 
 ## DockDemo
